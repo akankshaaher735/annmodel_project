@@ -1,0 +1,7 @@
+Flask
+gunicorn
+keras
+jax
+jaxlib
+numpy
+scipy
