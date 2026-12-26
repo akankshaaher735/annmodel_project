@@ -1,6 +1,6 @@
 # 🩺 DiaNova – AI-Powered Diabetes Prediction System
 
-**DiaNova** is a Deep Learning-based web application that predicts diabetes risk using an Artificial Neural Network (ANN). It analyzes personal health details and medical parameters to classify a user's health profile as **Diabetic or Not Diabetic**.
+**DiaNova** is an educational Deep Learning web application that demonstrates binary classification on health-related inputs using an Artificial Neural Network (ANN). The app displays the model labels **Diabetic or Not Diabetic**, which are not medical diagnoses.
 
 The application provides instant predictions along with model confidence and diabetes risk scores through a modern, interactive, and user-friendly interface.
 
@@ -15,7 +15,7 @@ The application provides instant predictions along with model confidence and dia
 - ⚡ **Instant Results:** Generates diabetes predictions immediately.
 - 📊 **Model Confidence:** Displays the confidence percentage of the prediction.
 - 📈 **Diabetes Score:** Shows the estimated diabetes score.
-- 🔒 **Privacy Focused:** The interface indicates that user information is not stored.
+- **Educational demo:** Use fictional sample values instead of personal health information.
 - 🎨 **Modern UI:** Features a clean healthcare-inspired design with interactive elements and visual feedback.
 
 ## 🧠 Deep Learning Model – Artificial Neural Network (ANN)
@@ -27,6 +27,12 @@ The model learns patterns from diabetes-related data during training and uses th
 **Prediction Categories:**
 - **Diabetic:** The model predicts a higher likelihood of diabetes.
 - **Not Diabetic:** The model predicts a lower likelihood of diabetes.
+
+## Model architecture and evaluation
+
+The application's code documents a Keras Sequential network with eight inputs, Dense layers of eight and seven ReLU units, and one sigmoid output. The eight input fields are gender, age, hypertension, heart disease, smoking history, BMI, HbA1c and blood glucose.
+
+The runtime uses Keras with its NumPy backend. Categorical codes must match the original training encodings. The training dataset source, train/test split and held-out performance metrics are not documented in this README. These should be recorded before relying on model performance. The sigmoid output is a model score, not a clinically calibrated probability or diagnosis.
 
 ## 📊 Prediction Output
 
