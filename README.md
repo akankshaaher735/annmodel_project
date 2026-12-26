@@ -1,4 +1,4 @@
-# 🩺 DiaNova – AI-Powered Diabetes Prediction System
+# DiaNova — Educational diabetes classification using an artificial neural network.
 
 **DiaNova** is an educational Deep Learning web application that demonstrates binary classification on health-related inputs using an Artificial Neural Network (ANN). The app displays the model labels **Diabetic or Not Diabetic**, which are not medical diagnoses.
 
