@@ -6,6 +6,10 @@ The application provides instant predictions along with model confidence and dia
 
 🌐 **Live Application:** https://annmodel-project-1.onrender.com/
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## ✨ Key Features
 
 - 🧠 **ANN-Based Prediction:** Uses a trained Artificial Neural Network for diabetes classification.
